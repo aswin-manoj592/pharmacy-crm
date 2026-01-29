@@ -1,0 +1,159 @@
+.billing-page {
+  padding: 1.5rem;
+  background: #f4f6f8;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.billing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.billing-header h2 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.bill-no {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Sections */
+.billing-section {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.billing-section h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+/* Inputs */
+.billing-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.billing-row input,
+.billing-section select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.billing-row input:focus,
+.billing-section select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Table */
+.billing-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.75rem;
+}
+
+.billing-table th,
+.billing-table td {
+  padding: 0.7rem;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.billing-table th {
+  background: #f1f5f9;
+}
+
+.billing-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* Buttons */
+.add-medicine-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.add-medicine-btn:hover {
+  background: #16a34a;
+}
+
+.generate-btn {
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.generate-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Summary */
+.billing-summary {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.summary-row.total {
+  font-weight: bold;
+  font-size: 1rem;
+}
+.billing-table input {
+  width: 100%;
+  padding: 0.4rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5f5;
+  font-size: 0.85rem;
+}
+
+.billing-table input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.remove-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  opacity: 0.9;
+}

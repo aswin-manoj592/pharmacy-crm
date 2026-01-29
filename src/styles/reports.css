@@ -1,0 +1,147 @@
+.reports-page {
+  padding: 1.5rem;
+  background: #f4f6f8;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.reports-header h2 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.reports-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.reports-actions input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 0.85rem;
+}
+
+.export-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.export-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Cards */
+.reports-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.report-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.report-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.report-card h3 {
+  margin-top: 0.5rem;
+  color: #1e293b;
+}
+
+/* Card Variants */
+.report-card.warning {
+  border-left: 5px solid #f59e0b;
+}
+
+.report-card.danger {
+  border-left: 5px solid #ef4444;
+}
+
+.report-card.success {
+  border-left: 5px solid #22c55e;
+}
+
+/* Sections */
+.report-section {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.report-section h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+/* Tables */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+  padding: 0.7rem;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.report-table th {
+  background: #f1f5f9;
+}
+
+.report-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* Status */
+.status {
+  font-weight: 600;
+}
+
+.status.ok {
+  color: #22c55e;
+}
+
+.status.warning {
+  color: #f59e0b;
+}
+
+.status.danger {
+  color: #ef4444;
+}
+
+.report-section canvas {
+  margin-top: 1rem;
+}
+
+.report-section {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+}
